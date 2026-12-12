@@ -1,0 +1,8 @@
+{
+  "appId": "com.footballpred.app",
+  "appName": "Football Predictor",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0b1020" },
+  "server": { "androidScheme": "https" },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
