@@ -13,7 +13,7 @@ app/        Android app (web UI in app/www, wrapped with Capacitor)
 
 1. **Predictions (GitHub Actions → `data` branch).** The *Update predictions* workflow downloads
    results, fixtures, odds and player stats, retrains the model, and publishes
-   `app-data/predictions.json` to the `data` branch. It runs about 3 times a day, plus whenever `model/`
+   `predictions.json` to the `data` branch. It runs about 3 times a day, plus whenever `model/`
    changes. A backtest also runs every Monday, which re-learns how much to trust the model versus the bookmakers.
 2. **The app** downloads that file and shows every upcoming match: win/draw/loss, expected goals, correct
    scores, over 2.5, BTTS, cards, referee, form, head to head, likely scorers and bookings, and value bets.

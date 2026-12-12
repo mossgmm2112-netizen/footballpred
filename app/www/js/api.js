@@ -5,7 +5,7 @@ import { VERSION } from "./version.js";
 const REPO = "mossgmm2112-netizen/footballpred";
 export const DEFAULTS = {
   repo: REPO,
-  dataUrl: `https://raw.githubusercontent.com/${REPO}/data/app-data/predictions.json`,
+  dataUrl: `https://raw.githubusercontent.com/${REPO}/data/predictions.json`,
   apiKey: "",          // API-Football key (free at dashboard.api-football.com)
   ghToken: "",         // optional GitHub token, only needed for "Refresh predictions now"
   leagues: "39,40",    // API-Football league ids to follow live (39 Premier League, 40 Championship)
